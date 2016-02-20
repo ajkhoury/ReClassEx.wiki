@@ -1,7 +1,3 @@
-# Compiling ReClass 2015
-
-These instructions are for Visual Studio 2015.
-
 ## Building SciLexer
 
 1. Open scintilla/vcbuild.
