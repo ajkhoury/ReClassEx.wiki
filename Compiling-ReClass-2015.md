@@ -13,10 +13,6 @@ The reason we generate 2 libraries is because ReClass 2015 uses the debug librar
 
 1. Open up ReClass.sln in the root repository folder.
 2. When prompted to upgrade VC++ compiler and libraries select "OK".
-3. ReClass (project) -> Properties -> General -> Whole Program Optimization -> No Whole Program Optimization
-4. ReClass (project) -> Properties -> Linker -> Advanced -> Image Has Safe Exception Handlers -> No (/SAFESEH:NO)
-5. Build the project. It should be in Debug by default.
-6. Switch to release mode and do steps 3 and 4 again.
-7. Build the project in Release.
+3. Build the project. x64 or x86, Debug or Release.
 
-You should now be able to find ReClass.exe and ReClass_Dbg.exe under the BIN folder.
+You should now be able to find ReClass.exe or ReClass_Dbg.exe under the BIN folder.
