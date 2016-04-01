@@ -1,5 +1,4 @@
-## Building SciLexer
-
+## Building SciLexer/Scintilla Library
 1. Open scintilla/vcbuild.
 2. Open SciLexer.sln in Visual Studio.
 3. When prompted to upgrade VC++ compiler and libraries select "OK".
@@ -9,8 +8,15 @@
 The reason we generate 2 libraries is because ReClass 2015 uses the debug library in the debug profile and the release library in the release profile.
 7. Close the solution.
 
-## Building ReClass 2015
+## Building BaeEngine Library
+- For x64 open the beaengine\build_2015_64 folder and build using BeaEngine.sln. Build for Release or Debug.
+- For x86 open the beaengine\build_2015 folder and build using BeaEngine.sln. Build for Release or Debug.
 
+## Building SQLite Library (optional)
+- This is optional. The SQLite parser for reclass files has not been completely implemented yet. You can just remove the CppSQLite3.h and CppSQLite3.cpp files and remove the Import function. 
+- To build go to SQLite\SQLite_Static_Library and open SQLite_Static_Library.sln. Build for x86, x64, Release or Debug.
+
+## Building ReClass 2015
 1. Open up ReClass.sln in the root repository folder.
 2. When prompted to upgrade VC++ compiler and libraries select "OK".
 3. Build the project. x64 or x86, Debug or Release.
