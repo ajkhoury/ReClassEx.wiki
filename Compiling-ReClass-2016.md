@@ -5,7 +5,7 @@
 4. SciLexer (project) -> Properties -> VC++ -> Code Generation -> Enable Function-Level Linking: Yes
 5. Build the project. It should be in Debug by default.
 6. Build the project in Release.
-The reason we generate 2 libraries is because ReClass 2015 uses the debug library in the debug profile and the release library in the release profile.
+The reason we generate 2 libraries is because ReClass 2016 uses the debug library in the debug profile and the release library in the release profile.
 7. Close the solution.
 
 ## Building BaeEngine Library
