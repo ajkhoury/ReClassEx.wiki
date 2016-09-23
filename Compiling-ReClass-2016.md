@@ -8,7 +8,8 @@
 The reason we generate 2 libraries is because ReClass 2016 uses the debug library in the debug profile and the release library in the release profile.
 7. Close the solution.
 
-## Building BaeEngine Library
+## Building BeaEngine Library
+  _**Building BeaEngine requires CMake.**_
 - For x64 open the beaengine\build_2015_64 folder and build using BeaEngine.sln. Build for Release or Debug.
 - For x86 open the beaengine\build_2015 folder and build using BeaEngine.sln. Build for Release or Debug.
 
