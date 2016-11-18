@@ -35,8 +35,8 @@ Callback for when the plugin state is changed (enabled or disabled). Plugins dis
 
 ### PluginSettingsDlg
 
+Window Proc for the settings dialog.
 
-
-`INT_PTR CALLBACK PluginSettingsDlg( HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam );`
+`INT_PTR CALLBACK PluginSettingsDlg( HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam )`
 
 
