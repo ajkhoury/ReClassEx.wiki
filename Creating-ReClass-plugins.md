@@ -77,3 +77,8 @@ Print text to the ReClass console window.
 
 `VOID PLUGIN_CC ReClassPrintConsole( const wchar_t* format, ... )`
 
+### ReClassGetProcessHandle
+
+Gets the current attached process handle, null if not attached.
+
+`HANDLE PLUGIN_CC ReClassGetProcessHandle( )`
