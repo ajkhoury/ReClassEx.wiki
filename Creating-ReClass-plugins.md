@@ -46,7 +46,6 @@ Register, remove, or check overrides for the read/write memory operations.
     typedef BOOL( PLUGIN_CC *tReadMemoryOperation )(IN LPVOID Address, IN LPVOID Buffer, IN SIZE_T Size, OUT PSIZE_T BytesRead);
     typedef BOOL( PLUGIN_CC *tWriteMemoryOperation )(IN LPVOID Address, IN LPVOID Buffer, IN SIZE_T Size, OUT PSIZE_T BytesWritten);
 
-
     BOOL PLUGIN_CC ReClassOverrideReadMemoryOperation( tReadMemoryOperation MemRead );
     BOOL PLUGIN_CC ReClassOverrideWriteMemoryOperation( tWriteMemoryOperation MemWrite );
     BOOL PLUGIN_CC ReClassOverrideMemoryOperations( tReadMemoryOperation MemRead, tWriteMemoryOperation MemWrite );
@@ -54,3 +53,19 @@ Register, remove, or check overrides for the read/write memory operations.
     BOOL PLUGIN_CC ReClassRemoveWriteMemoryOverride( );
     BOOL PLUGIN_CC ReClassIsReadMemoryOverriden( );
     BOOL PLUGIN_CC ReClassIsWriteMemoryOverriden( );
+
+
+### Handle Overrides
+
+Register, remove, or check overrides for the opening of handles for various process/thread operations.
+
+    typedef HANDLE( PLUGIN_CC *tOpenProcessOperation )(IN DWORD dwDesiredAccess, IN BOOL bInheritHandle, IN DWORD dwProcessID);
+    typedef HANDLE( PLUGIN_CC *tOpenThreadOperation )(IN DWORD dwDesiredAccess, IN BOOL bInheritHandle, IN DWORD dwThreadID);
+
+    BOOL PLUGIN_CC ReClassOverrideOpenProcessOperation( tOpenProcessOperation ProcessOpen );
+    BOOL PLUGIN_CC ReClassOverrideOpenThreadOperation( tOpenThreadOperation ThreadOpen );
+    BOOL PLUGIN_CC ReClassOverrideHandleOperations( tOpenProcessOperation ProcessOpen, tOpenThreadOperation ThreadOpen );
+    BOOL PLUGIN_CC ReClassRemoveOpenProcessOverride( );
+    BOOL PLUGIN_CC ReClassRemoveOpenThreadOverride( );
+    BOOL PLUGIN_CC ReClassIsOpenProcessOverriden( );
+    BOOL PLUGIN_CC ReClassIsOpenThreadOverriden( );
