@@ -11,13 +11,13 @@ Here is a quick rundown of the plugin API and it's callbacks and structures.
 
 ### RECLASS_PLUGIN_INFO
 
-`typedef struct _RECLASS_PLUGIN_INFO
-{
+    typedef struct _RECLASS_PLUGIN_INFO
+    {
 	wchar_t Name[256];	//< Name of the plugin
 	wchar_t Version[256];	//< Plugin version
 	wchar_t About[2048];	//< Small snippet about the plugin 
 	int DialogID;		//< Identifier for the settings dialog
-} RECLASS_PLUGIN_INFO, *PRECLASS_PLUGIN_INFO, *LPRECLASS_PLUGIN_INFO;`
+    } RECLASS_PLUGIN_INFO, *PRECLASS_PLUGIN_INFO, *LPRECLASS_PLUGIN_INFO;`
 
 ### PluginInit
 
