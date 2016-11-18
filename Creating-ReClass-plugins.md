@@ -39,4 +39,14 @@ Window Proc for the settings dialog.
 
 `INT_PTR CALLBACK PluginSettingsDlg( HWND hWnd, UINT Msg, WPARAM wParam, LPARAM lParam )`
 
+### Memory Overrides
 
+Register or remove overrides for the read/write memory operations.
+
+    BOOL PLUGIN_CC ReClassOverrideReadMemoryOperation( tReadMemoryOperation MemRead );
+    BOOL PLUGIN_CC ReClassOverrideWriteMemoryOperation( tWriteMemoryOperation MemWrite );
+    BOOL PLUGIN_CC ReClassOverrideMemoryOperations( tReadMemoryOperation MemRead, tWriteMemoryOperation MemWrite );
+    BOOL PLUGIN_CC ReClassRemoveReadMemoryOverride( );
+    BOOL PLUGIN_CC ReClassRemoveWriteMemoryOverride( );
+    BOOL PLUGIN_CC ReClassIsReadMemoryOverriden( );
+    BOOL PLUGIN_CC ReClassIsWriteMemoryOverriden( );
