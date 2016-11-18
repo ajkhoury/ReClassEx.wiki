@@ -41,7 +41,7 @@ Window Proc for the settings dialog.
 
 ### Memory Overrides
 
-Register or remove overrides for the read/write memory operations.
+Register, remove, or check overrides for the read/write memory operations.
 
     BOOL PLUGIN_CC ReClassOverrideReadMemoryOperation( tReadMemoryOperation MemRead );
     BOOL PLUGIN_CC ReClassOverrideWriteMemoryOperation( tWriteMemoryOperation MemWrite );
