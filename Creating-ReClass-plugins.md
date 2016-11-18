@@ -7,6 +7,10 @@ With plugins you can override memory operations such as reading memory, and writ
 
 ## ReClass Plugin API header
 
+Here is a quick rundown of the plugin API and it's callbacks.
+
+### PluginInit
+
 Plugin initialization callback to fill in the RECLASS_PLUGIN_INFO struct, and initialize any other plugin resources.
 
 `BOOL PLUGIN_CC PluginInit( PRECLASS_PLUGIN_INFO lpRCInfo );`
