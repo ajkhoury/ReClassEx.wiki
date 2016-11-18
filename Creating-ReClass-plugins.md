@@ -69,3 +69,11 @@ Register, remove, or check overrides for the opening of handles for various proc
     BOOL PLUGIN_CC ReClassRemoveOpenThreadOverride( );
     BOOL PLUGIN_CC ReClassIsOpenProcessOverriden( );
     BOOL PLUGIN_CC ReClassIsOpenThreadOverriden( );
+
+
+### ReClassPrintConsole
+
+Print text to the ReClass console window.
+
+`VOID PLUGIN_CC ReClassPrintConsole( const wchar_t* format, ... )`
+
