@@ -13,10 +13,6 @@ The reason we generate 2 libraries is because ReClass 2016 uses the debug librar
 - For x64 open the beaengine\build_2015_64 folder and build using BeaEngine.sln. Build for Release or Debug.
 - For x86 open the beaengine\build_2015 folder and build using BeaEngine.sln. Build for Release or Debug.
 
-## Building SQLite Library (optional)
-- This is optional. The SQLite parser for reclass files has not been completely implemented yet. You can just remove the CppSQLite3.h and CppSQLite3.cpp files and remove the Import function. 
-- To build go to SQLite\SQLite_Static_Library and open SQLite_Static_Library.sln. Build for x86, x64, Release or Debug.
-
 ## DIA SDK
 - For PDB symbol loading, the DIA SDK is needed. Add the DIA SDK include path and library path to the project.
 - Usually located at '$(VSInstallDir)\DIA SDK\include' and '$(VSInstallDir)\DIA SDK\lib'
