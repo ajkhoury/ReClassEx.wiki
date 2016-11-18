@@ -88,3 +88,9 @@ Gets the current attached process handle, null if not attached.
 Return the main window handle for ReClass.
 
 `HWND PLUGIN_CC ReClassMainWindow( )`
+
+### ReClassRibbonInterface
+
+Get the ribbon interface for MFC (useful for adding custom buttons and such)
+
+`CMFCRibbonBar* PLUGIN_CC ReClassRibbonInterface( )`
