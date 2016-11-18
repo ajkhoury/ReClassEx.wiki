@@ -7,7 +7,7 @@ With plugins you can override memory operations such as reading memory, and writ
 
 ## ReClass Plugin API header
 
-Here is a quick rundown of the plugin API and it's callbacks.
+Here is a quick rundown of the plugin API and it's callbacks and structures.
 
 ### PluginInit
 
