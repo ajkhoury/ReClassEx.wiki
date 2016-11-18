@@ -11,6 +11,8 @@ Here is a quick rundown of the plugin API and it's callbacks and structures.
 
 ### RECLASS_PLUGIN_INFO
 
+Plugin info structure to be filled in during initialization which is passed back to ReClass to display in the plugins dialog
+
     typedef struct _RECLASS_PLUGIN_INFO
     {
         wchar_t Name[256];       //< Name of the plugin
