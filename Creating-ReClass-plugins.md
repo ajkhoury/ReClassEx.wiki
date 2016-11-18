@@ -27,3 +27,9 @@ Plugin initialization callback to fill in the RECLASS_PLUGIN_INFO struct, and in
 
 `BOOL PLUGIN_CC PluginInit( PRECLASS_PLUGIN_INFO lpRCInfo );`
 
+### PluginStateChange
+
+Callback for when the plugin state is changed (enabled or disabled). Plugins disabled and enabled state are dependent on the implementation inside the plugin. All we do is send a state change to plugins for them to disable or enable their functionality.
+
+`VOID PLUGIN_CC PluginStateChange( BOOL state );`
+
