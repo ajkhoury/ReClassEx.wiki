@@ -41,7 +41,7 @@ Window Proc for the settings dialog.
 
 ### Memory Overrides
 
-Register, remove, or check overrides for the read/write memory operations.
+Register, remove, get or check overrides for the read/write memory operations.
 
     typedef BOOL( PLUGIN_CC *tReadMemoryOperation )(IN LPVOID Address, IN LPVOID Buffer, IN SIZE_T Size, OUT PSIZE_T BytesRead);
     typedef BOOL( PLUGIN_CC *tWriteMemoryOperation )(IN LPVOID Address, IN LPVOID Buffer, IN SIZE_T Size, OUT PSIZE_T BytesWritten);
@@ -57,7 +57,7 @@ Register, remove, or check overrides for the read/write memory operations.
 
 ### Handle Overrides
 
-Register, remove, or check overrides for the opening of handles for various process/thread operations.
+Register, remove, get or check overrides for the opening of handles for various process/thread operations.
 
     typedef HANDLE( PLUGIN_CC *tOpenProcessOperation )(IN DWORD dwDesiredAccess, IN BOOL bInheritHandle, IN DWORD dwProcessID);
     typedef HANDLE( PLUGIN_CC *tOpenThreadOperation )(IN DWORD dwDesiredAccess, IN BOOL bInheritHandle, IN DWORD dwThreadID);
