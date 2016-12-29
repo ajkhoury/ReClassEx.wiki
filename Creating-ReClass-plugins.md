@@ -87,7 +87,7 @@ Returns the current attached process handle, null if not attached.
 
 Returns the current attached process ID, 0 if not attached.
 
-'DWORD PLUGIN_CC ReClassGetProcessId( )'
+`DWORD PLUGIN_CC ReClassGetProcessId( )`
 
 ### ReClassMainWindow
 
