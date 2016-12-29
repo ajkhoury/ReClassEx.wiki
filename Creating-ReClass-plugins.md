@@ -79,9 +79,15 @@ Print text to the ReClass console window.
 
 ### ReClassGetProcessHandle
 
-Gets the current attached process handle, null if not attached.
+Returns the current attached process handle, null if not attached.
 
 `HANDLE PLUGIN_CC ReClassGetProcessHandle( )`
+
+### ReClassGetProcessId 
+
+Returns the current attached process ID, 0 if not attached.
+
+'DWORD PLUGIN_CC ReClassGetProcessId( )'
 
 ### ReClassMainWindow
 
