@@ -71,6 +71,8 @@ Register, remove, get or check overrides for the opening of handles for various 
     BOOL PLUGIN_CC ReClassRemoveOpenThreadOverride( );
     BOOL PLUGIN_CC ReClassIsOpenProcessOverriden( );
     BOOL PLUGIN_CC ReClassIsOpenThreadOverriden( );
+    tOpenProcessOperation PLUGIN_CC ReClassGetCurrentOpenProcess( );
+    tOpenThreadOperation PLUGIN_CC ReClassGetCurrentOpenThread( );
 
 
 ### ReClassPrintConsole
