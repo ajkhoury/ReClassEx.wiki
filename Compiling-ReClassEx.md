@@ -17,7 +17,7 @@ The reason we generate 2 libraries is because ReClass 2016 uses the debug librar
 - For PDB symbol loading, the DIA SDK is needed. Add the DIA SDK include path and library path to the project.
 - Usually located at '$(VSInstallDir)\DIA SDK\include' and '$(VSInstallDir)\DIA SDK\lib'
 
-## Building ReClass 2016
+## Building ReClassEx
 1. Open up ReClass.sln in the root repository folder.
 2. When prompted to upgrade VC++ compiler and libraries select "OK".
 3. Build the project. x64 or x86, Debug or Release.
