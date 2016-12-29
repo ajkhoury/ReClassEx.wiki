@@ -53,6 +53,8 @@ Register, remove, get or check overrides for the read/write memory operations.
     BOOL PLUGIN_CC ReClassRemoveWriteMemoryOverride( );
     BOOL PLUGIN_CC ReClassIsReadMemoryOverriden( );
     BOOL PLUGIN_CC ReClassIsWriteMemoryOverriden( );
+    tReadMemoryOperation PLUGIN_CC ReClassGetCurrentReadMemory( );
+    tWriteMemoryOperation PLUGIN_CC ReClassGetCurrentWriteMemory( );
 
 
 ### Handle Overrides
