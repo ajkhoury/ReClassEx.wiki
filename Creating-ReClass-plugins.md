@@ -17,26 +17,26 @@ Plugin info structure to be filled in during initialization which is passed back
         wchar_t Name[256];       //!< Name of the plugin
         wchar_t Version[256];    //!< Plugin version
         wchar_t About[2048];     //!< Small snippet about the plugin 
-        int DialogID;            //!< Identifier for the settings dialog
+        int DialogId;            //!< Identifier for the settings dialog
     } RECLASS_PLUGIN_INFO, *PRECLASS_PLUGIN_INFO, *LPRECLASS_PLUGIN_INFO;
 
 ### PluginInit
 
 Plugin initialization callback to fill in the RECLASS_PLUGIN_INFO struct, and initialize any other plugin resources.
 
-`BOOL PLUGIN_CC PluginInit( OUT LPRECLASS_PLUGIN_INFO lpRCInfo )`
+    BOOL PLUGIN_CC PluginInit( OUT LPRECLASS_PLUGIN_INFO lpRCInfo )
 
 ### PluginStateChange
 
 Callback for when the plugin state is changed (enabled or disabled). Plugins disabled and enabled state are dependent on the implementation inside the plugin. All we do is send a state change to plugins for them to disable or enable their functionality.
 
-`VOID PLUGIN_CC PluginStateChange( IN BOOL State )`
+    VOID PLUGIN_CC PluginStateChange( IN BOOL State )
 
 ### PluginSettingsDlg
 
 Window Proc for the settings dialog.
 
-`INT_PTR PLUGIN_CC PluginSettingsDlg( IN HWND hWnd, IN UINT Msg, IN WPARAM wParam, IN LPARAM lParam )`
+    INT_PTR PLUGIN_CC PluginSettingsDlg( IN HWND hWnd, IN UINT Msg, IN WPARAM wParam, IN LPARAM lParam )
 
 ### Memory Overrides
 
@@ -66,43 +66,43 @@ Register, remove, get or check overrides for the opening of handles for various 
     BOOL PLUGIN_CC ReClassOverrideOpenProcessOperation( IN PPLUGIN_OPEN_PROCESS_OPERATION OpenProcessOperation );
     BOOL PLUGIN_CC ReClassOverrideOpenThreadOperation( IN PPLUGIN_OPEN_THREAD_OPERATION OpenThreadOperation );
     BOOL PLUGIN_CC ReClassOverrideHandleOperations( IN PPLUGIN_OPEN_PROCESS_OPERATION OpenProcessOperation, IN PPLUGIN_OPEN_THREAD_OPERATION OpenThreadOperation );
-    BOOL PLUGIN_CC ReClassRemoveOpenProcessOverride( );
-    BOOL PLUGIN_CC ReClassRemoveOpenThreadOverride( );
-    BOOL PLUGIN_CC ReClassIsOpenProcessOverriden( );
-    BOOL PLUGIN_CC ReClassIsOpenThreadOverriden( );
-    PPLUGIN_OPEN_PROCESS_OPERATION PLUGIN_CC ReClassGetCurrentOpenProcess( );
-    PPLUGIN_OPEN_THREAD_OPERATION PLUGIN_CC ReClassGetCurrentOpenThread( );
+    BOOL PLUGIN_CC ReClassRemoveOpenProcessOverride( VOID );
+    BOOL PLUGIN_CC ReClassRemoveOpenThreadOverride( VOID );
+    BOOL PLUGIN_CC ReClassIsOpenProcessOverriden( VOID );
+    BOOL PLUGIN_CC ReClassIsOpenThreadOverriden( VOID );
+    PPLUGIN_OPEN_PROCESS_OPERATION PLUGIN_CC ReClassGetCurrentOpenProcess( VOID );
+    PPLUGIN_OPEN_THREAD_OPERATION PLUGIN_CC ReClassGetCurrentOpenThread( VOID );
 
 
 ### ReClassPrintConsole
 
 Print text to the ReClass console window.
 
-`VOID CDECL ReClassPrintConsole( const wchar_t* format, ... )`
+    VOID CDECL ReClassPrintConsole( IN const wchar_t* Format, ... )
 
 ### ReClassGetProcessHandle
 
 Returns the current attached process handle, null if not attached.
 
-`HANDLE PLUGIN_CC ReClassGetProcessHandle( )`
+    HANDLE PLUGIN_CC ReClassGetProcessHandle( VOID )
 
 ### ReClassGetProcessId 
 
 Returns the current attached process ID, 0 if not attached.
 
-`DWORD PLUGIN_CC ReClassGetProcessId( )`
+    DWORD PLUGIN_CC ReClassGetProcessId( VOID )
 
 ### ReClassMainWindow
 
 Return the main window handle for ReClass.
 
-`HWND PLUGIN_CC ReClassMainWindow( )`
+    HWND PLUGIN_CC ReClassMainWindow( VOID )
 
 ### ReClassRibbonInterface
 
 Get the ribbon interface for MFC (useful for adding custom buttons and such)
 
-`CMFCRibbonBar* PLUGIN_CC ReClassRibbonInterface( )`
+    CMFCRibbonBar* PLUGIN_CC ReClassRibbonInterface( VOID )
 
 ### TODO 
 
